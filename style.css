@@ -276,10 +276,11 @@ section{ position:relative; z-index:1; padding:112px 0; }
 .format-card p{ color:rgba(252,251,249,0.68); font-size:0.94rem; margin:0; }
 
 /* ---------- testimonials ---------- */
-.testi-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:26px; }
+.testi-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:26px; }
 .testi{
-  background:var(--paper-2); border-radius:6px; padding:32px 28px; position:relative;
+  background:var(--paper-2); border-radius:6px; padding:32px 28px; position:relative; margin:0;
 }
+.testi blockquote{ margin:0; }
 .testi p.quote{
   font-family:var(--serif); font-style:italic; font-size:1.08rem; line-height:1.55; margin:0 0 18px;
 }
