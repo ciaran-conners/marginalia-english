@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ciaran-conners.github.io/marginalia-english/sitemap.xml
