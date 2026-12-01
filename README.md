@@ -18,7 +18,7 @@ Every call to action uses the same Google Calendar booking link. To change it, s
 
 The testimonials section in `index.html` is commented out until real client quotes are available. To turn it on, remove the comment wrapper and replace the placeholders.
 
-Live at **https://ciaran-conners.github.io/marginalia-english/**
+Live at **https://techenglishcoach.com/** (registered at Porkbun; the old `ciaran-conners.github.io/marginalia-english/` address redirects here)
 
 ## SEO
 
@@ -27,12 +27,14 @@ Live at **https://ciaran-conners.github.io/marginalia-english/**
 - `robots.txt` allows everything and points to the sitemap.
 - The FAQ JSON-LD in `index.html` repeats the visible FAQ text. Keep the two in sync.
 
-## Switching to a custom domain
+## Custom domain
 
-1. Buy the domain and add it under the repo's **Settings → Pages → Custom domain**. This creates a `CNAME` file. Enable **Enforce HTTPS** once the certificate is issued.
-2. At your DNS provider, point the apex domain at GitHub Pages with A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, and add a `www` CNAME to `ciaran-conners.github.io`.
-3. Find and replace `https://ciaran-conners.github.io/marginalia-english/` with `https://yourdomain.com/` across all files (HTML, `sitemap.xml`, `robots.txt`, this README).
-4. In Google Search Console, add the new domain property and submit `https://yourdomain.com/sitemap.xml`.
+The site is served at `techenglishcoach.com`, registered at Porkbun.
+
+- The `CNAME` file in the repo root holds the domain. Don't delete it, or GitHub Pages falls back to the github.io address.
+- DNS at Porkbun: four A records on the apex (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and a `www` CNAME to `ciaran-conners.github.io`.
+- **Enforce HTTPS** is on under the repo's **Settings → Pages**.
+- All canonical, Open Graph, JSON-LD, sitemap and robots URLs use `https://techenglishcoach.com/`.
 
 ## Deploying
 GitHub Pages serves `main` from the repo root. Pushing to `main` redeploys automatically.
