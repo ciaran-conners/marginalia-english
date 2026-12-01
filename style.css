@@ -440,3 +440,8 @@ footer .brand{ font-size:1.1rem; }
 }
 
 .msg-body .mk{ white-space:normal; }
+
+.prose code, .phrase-table code{
+  font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.86em;
+  background:var(--paper); border:1px solid var(--line); border-radius:3px; padding:0 4px;
+}

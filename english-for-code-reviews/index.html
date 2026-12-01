@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English for Code Reviews &amp; PR Descriptions | Ciarán Conners</title>
+<meta name="description" content="Write clear PR descriptions and code review comments in English that don't sound harsh. Phrases, a PR template and coaching from a former software engineer.">
+<link rel="canonical" href="https://ciaran-conners.github.io/marginalia-english/english-for-code-reviews/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="English for code reviews and PR descriptions">
+<meta property="og:description" content="Review comments that are direct without sounding rude, and PR descriptions reviewers actually read.">
+<meta property="og:url" content="https://ciaran-conners.github.io/marginalia-english/english-for-code-reviews/">
+<meta property="og:image" content="https://ciaran-conners.github.io/marginalia-english/ciaran.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "English for code reviews and PR descriptions",
+      "serviceType": "English writing coaching for software engineers",
+      "url": "https://ciaran-conners.github.io/marginalia-english/english-for-code-reviews/",
+      "description": "One-to-one coaching for software engineers on writing PR descriptions and code review comments in clear, natural English.",
+      "areaServed": "Worldwide",
+      "provider": { "@id": "https://ciaran-conners.github.io/marginalia-english/#service" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ciaran-conners.github.io/marginalia-english/" },
+        { "@type": "ListItem", "position": 2, "name": "English for code reviews", "item": "https://ciaran-conners.github.io/marginalia-english/english-for-code-reviews/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site">
+  <nav class="wrap">
+    <a href="../" class="brand">Ciarán Conners<span class="brand-sub">English coaching for tech professionals</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../#coaching">Coaching</a></li>
+      <li><a href="../#about">About</a></li>
+      <li><a href="../#faq">FAQ</a></li>
+      <li><a href="#book">Book</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:16px;">
+      <span class="badge">Online · Boston</span>
+      <a href="https://calendar.app.google/3NBCwgwJJ7fkQWBe8" class="nav-cta"
+         target="_blank" rel="noopener">Book a call</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="../">Home</a> / English for code reviews</div>
+      <span class="eyebrow">English for code reviews</span>
+      <h1>Review comments that are direct, not rude.</h1>
+      <p class="lede">In your first language you know exactly how a comment will land. In English, “This is wrong” can read as an attack, and “Maybe possibly consider…” can read as unsure. I’m a former software engineer, and I help engineers write PRs and reviews that are clear, kind and taken seriously.</p>
+      <div class="hero-ctas">
+        <a href="https://calendar.app.google/3NBCwgwJJ7fkQWBe8" class="btn btn-primary"
+           target="_blank" rel="noopener">Book a free 20-minute call</a>
+        <a href="#comments" class="btn btn-ghost">See example comments</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap prose">
+      <h2>PR descriptions reviewers actually read</h2>
+      <p>A good PR description answers three questions before anyone opens the diff: what changed, why, and how you know it works. Short headings and plain sentences beat long paragraphs.</p>
+      <blockquote><p><strong>What:</strong> Add retry with exponential backoff to the webhook worker.<br>
+      <strong>Why:</strong> About 2% of deliveries fail on transient 503s and are never retried (see INC-412).<br>
+      <strong>How to test:</strong> Run <code>make test-webhooks</code>. I also forced 503s in staging and confirmed three retries before the job is marked failed.<br>
+      <strong>Notes:</strong> The max retry count is hard-coded for now. Happy to make it configurable in a follow-up.</p></blockquote>
+      <ul>
+        <li><strong>Lead with the change,</strong> not the story of how you found it.</li>
+        <li><strong>Say what you’re unsure about:</strong> “I’d especially like eyes on the locking in <code>queue.go</code>.”</li>
+        <li><strong>Mark what’s out of scope:</strong> “Not addressed here: …” stops the same question coming up five times.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Instead of / try</span>
+        <h2>Review comments that land well</h2>
+        <p>The comments on the left aren’t wrong. They just sound harsher in English than most people intend. Asking questions and labeling how important a comment is does most of the work.</p>
+      </div>
+      <table class="phrase-table">
+        <thead>
+          <tr><th scope="col">Instead of</th><th scope="col">Try</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="instead">This is wrong.</td><td class="try">I think this misses the case where <code>user</code> is null. What happens then?</td></tr>
+          <tr><td class="instead">Why did you do it like this?</td><td class="try">What was the reason for doing it this way? I’d have reached for a map here.</td></tr>
+          <tr><td class="instead">Change the name.</td><td class="try">Nit: <code>data</code> is a bit vague. Maybe <code>pendingInvoices</code>?</td></tr>
+          <tr><td class="instead">This is bad for performance.</td><td class="try">This runs a query per item, so it could get slow with large carts. Could we batch it?</td></tr>
+          <tr><td class="instead">You forgot the tests.</td><td class="try">Could we add a test for the retry path before merging?</td></tr>
+          <tr><td class="instead">Maybe it would possibly be better if…</td><td class="try">Suggestion (non-blocking): …</td></tr>
+          <tr><td class="instead">OK.</td><td class="try">Looks good. Nice cleanup of the error handling.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap prose">
+      <h2>Replying to feedback</h2>
+      <p>Answering a reviewer is a conversation, too. The aim is to agree quickly when they’re right, and explain calmly when you see it differently.</p>
+      <ul>
+        <li>“Good catch, fixed in <code>a1b2c3</code>.”</li>
+        <li>“Fair point. I’ll handle that in a follow-up PR so this one stays small.”</li>
+        <li>“I considered that, but went with X because… Happy to change it if you feel strongly.”</li>
+        <li>“I’m not sure I follow. Do you mean the retry logic or the timeout?”</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Review jargon</span>
+        <h2>The shorthand you’ll see</h2>
+      </div>
+      <table class="phrase-table">
+        <thead>
+          <tr><th scope="col">Term</th><th scope="col">What it means</th><th scope="col">In a comment</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="term">nit</td><td>a small, optional point</td><td class="example">“Nit: extra blank line.”</td></tr>
+          <tr><td class="term">LGTM</td><td>“looks good to me”, an approval</td><td class="example">“LGTM once CI passes.”</td></tr>
+          <tr><td class="term">PTAL</td><td>“please take another look”</td><td class="example">“Addressed your comments, PTAL.”</td></tr>
+          <tr><td class="term">blocking</td><td>must be fixed before merging</td><td class="example">“Blocking: this leaks the API key in logs.”</td></tr>
+          <tr><td class="term">non-blocking</td><td>a suggestion that can wait</td><td class="example">“Non-blocking, but a helper would tidy this up.”</td></tr>
+          <tr><td class="term">follow-up</td><td>a separate, later change</td><td class="example">“Let’s do the rename in a follow-up.”</td></tr>
+          <tr><td class="term">bikeshed</td><td>to argue over a trivial detail</td><td class="example">“Not going to bikeshed the name. Either is fine.”</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap prose">
+      <h2>How we work on it</h2>
+      <ul>
+        <li><strong>Your real PRs and reviews:</strong> bring recent ones (redacted if you like) and we rewrite them together.</li>
+        <li><strong>Tone calibration:</strong> how direct is right for your team, from a startup that loves blunt feedback to a big US company where everything is softened.</li>
+        <li><strong>Templates you’ll reuse:</strong> PR descriptions, design doc sections and incident updates that sound like you.</li>
+      </ul>
+      <p>Everything you share stays confidential.</p>
+    </div>
+  </section>
+
+  <section class="cta-band" id="book">
+    <div class="wrap">
+      <h2>Want your reviews to land the way you mean them?</h2>
+      <p>Book a free 20-minute call. Bring a PR or a review thread if you have one, and I’ll show you what I’d change. We’ll go through rates on the call.</p>
+      <a href="https://calendar.app.google/3NBCwgwJJ7fkQWBe8" class="btn btn-primary"
+         target="_blank" rel="noopener">Book a free call</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="../" class="brand">Ciarán Conners<span class="brand-sub">English coaching for tech professionals</span></a>
+    <ul class="foot-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../technical-interview-english/">Interview English</a></li>
+      <li><a href="../english-for-meetings/">English for meetings</a></li>
+      <li><a href="../english-for-one-on-ones/">1:1s with your manager</a></li>
+    </ul>
+    <span class="foot-note">© 2026 Ciarán Conners, Boston.</span>
+  </div>
+</footer>
+
+<script>
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+
+</body>
+</html>

@@ -7,6 +7,8 @@ Static site: online English coaching for engineers and tech professionals, based
 | Home | `index.html` | `/` |
 | Technical interview English | `technical-interview-english/index.html` | `/technical-interview-english/` |
 | English for meetings | `english-for-meetings/index.html` | `/english-for-meetings/` |
+| English for code reviews | `english-for-code-reviews/index.html` | `/english-for-code-reviews/` |
+| English for 1:1s | `english-for-one-on-ones/index.html` | `/english-for-one-on-ones/` |
 
 Clean URLs come from the directory structure. GitHub Pages serves `index.html` for a directory, so no router or redirects are needed.
 
