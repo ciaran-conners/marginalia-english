@@ -145,6 +145,13 @@ nav.wrap{
   display:flex; gap:12px; align-items:flex-start; font-size:0.96rem; color:var(--ink);
 }
 
+/* hero without a side card: one column, wider headline, credentials in two columns */
+.hero.hero-solo .wrap{ grid-template-columns:1fr; }
+.hero.hero-solo h1{ max-width:16ch; }
+.hero.hero-solo p.lede{ max-width:60ch; }
+.hero.hero-solo .credentials{ grid-template-columns:repeat(2, max-content); column-gap:48px; }
+@media (max-width: 720px){ .hero.hero-solo .credentials{ grid-template-columns:1fr; } }
+
 /* ---------- signature: marked-up essay card ---------- */
 .essay-card{
   background:#FFFFFF;

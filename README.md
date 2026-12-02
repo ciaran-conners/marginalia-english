@@ -1,6 +1,9 @@
 # Ciarán Conners — English coaching for tech professionals
 
-Static site: online English coaching for engineers and tech professionals, based in Boston. No build step, no framework.
+Static site with two variants on one domain, based in Boston. No build step, no framework.
+
+- **English coaching for tech professionals** (the home page and its landing pages).
+- **Student tutoring** (`/tutoring/`): college application essays, SAT Reading and Writing, and history for high school students. It has its own nav, branding line and FAQ, and links back to the English coaching side.
 
 | Page | File | URL |
 | --- | --- | --- |
@@ -9,6 +12,7 @@ Static site: online English coaching for engineers and tech professionals, based
 | English for meetings | `english-for-meetings/index.html` | `/english-for-meetings/` |
 | English for code reviews | `english-for-code-reviews/index.html` | `/english-for-code-reviews/` |
 | English for 1:1s | `english-for-one-on-ones/index.html` | `/english-for-one-on-ones/` |
+| Student tutoring | `tutoring/index.html` | `/tutoring/` |
 
 Clean URLs come from the directory structure. GitHub Pages serves `index.html` for a directory, so no router or redirects are needed.
 
@@ -22,7 +26,7 @@ Live at **https://techenglishcoach.com/** (registered at Porkbun; the old `ciara
 
 ## SEO
 
-- Each page has its own `<title>`, meta description, canonical URL, Open Graph tags and JSON-LD structured data. The home page has `ProfessionalService`, `Person` and `FAQPage`; the landing pages have `Service` and `BreadcrumbList`.
+- Each page has its own `<title>`, meta description, canonical URL, Open Graph tags and JSON-LD structured data. The home page has `ProfessionalService`, `Person` and `FAQPage`; the landing pages have `Service` and `BreadcrumbList`; `/tutoring/` has its own `ProfessionalService`, `BreadcrumbList` and `FAQPage`.
 - `sitemap.xml` lists every page. Update `<lastmod>` when a page changes meaningfully, and add new pages to it.
 - `robots.txt` allows everything and points to the sitemap.
 - The FAQ JSON-LD in `index.html` repeats the visible FAQ text. Keep the two in sync.
