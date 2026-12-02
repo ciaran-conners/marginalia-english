@@ -447,7 +447,9 @@ footer .brand{ font-size:1.1rem; }
   .phrase-table td.term{ white-space:normal; }
 }
 
-.msg-body .mk{ white-space:normal; }
+.msg-body .mk, .essay-text .mk{ white-space:normal; }
+.essay-text{ margin:0; }
+.essay-text.draft-before{ color:var(--ink-soft); }
 
 .prose code, .phrase-table code{
   font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.86em;
