@@ -3,7 +3,7 @@
 Static site with two variants on one domain, based in Boston. No build step, no framework.
 
 - **English coaching for tech professionals** (the home page and its landing pages).
-- **Student tutoring** (`/tutoring/`): college application essays, SAT Reading and Writing, and history for high school students. It has its own nav, branding line and FAQ, and links back to the English coaching side.
+- **Student tutoring** (`tutoring/`): college application essays, SAT Reading and Writing, and history for high school students. **Not deployed yet.** `_config.yml` excludes it from GitHub Pages until it moves to its own domain. It isn't linked from the English coaching pages or listed in `sitemap.xml`.
 
 | Page | File | URL |
 | --- | --- | --- |
@@ -12,7 +12,7 @@ Static site with two variants on one domain, based in Boston. No build step, no 
 | English for meetings | `english-for-meetings/index.html` | `/english-for-meetings/` |
 | English for code reviews | `english-for-code-reviews/index.html` | `/english-for-code-reviews/` |
 | English for 1:1s | `english-for-one-on-ones/index.html` | `/english-for-one-on-ones/` |
-| Student tutoring | `tutoring/index.html` | `/tutoring/` |
+| Student tutoring (not deployed) | `tutoring/index.html` | n/a |
 
 Clean URLs come from the directory structure. GitHub Pages serves `index.html` for a directory, so no router or redirects are needed.
 

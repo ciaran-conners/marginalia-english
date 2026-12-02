@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) build settings.
+# tutoring/ is kept in the repo but not published until it moves to its own domain.
+exclude:
+  - tutoring/
+  - README.md
